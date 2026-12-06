@@ -1,8 +1,8 @@
 # Submission Header: Problem 1 – High-Precision Bond Pricing Engine
-**Candidate Name:** [FULL NAME]
-**Institution & Roll Identifier:** [VIT Bhopal | ROLL NUMBER]
-**GitHub Repository Link:** [URL]
-**Target Commit Hash:** [SHA]
+**Candidate Name:** [Shailendra Singh]
+**Institution & Roll Identifier:** [VIT Bhopal University| 23BCE11494]
+**GitHub Repository Link:** [https://github.com/Shailendra27singh/Yubi-Challenge-]
+**Target Commit Hash:** [SHA-I]
 
 ## 1. Problem Definition
 Price fixed-rate bonds deterministically and fast: handle term-sheet conventions (day counts, frequencies, business-day rules, stub periods), market data (zero curve), price↔yield conversion, risk analytics, and demand elasticity for quoting.
